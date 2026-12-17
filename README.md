@@ -299,6 +299,13 @@ This project is licensed under the [GNU General Public License v3.0 (GPLv3)](LIC
 
 <div align="center">
 
+<a href="https://iambgx.in">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BGx-11/BGx-11/main/assets/brand/author-dark.svg">
+    <img src="https://raw.githubusercontent.com/BGx-11/BGx-11/main/assets/brand/author-light.svg" height="32" alt="BGx">
+  </picture>
+</a>
+
 **Devansh Agarwal (BGx)**  
 *Cyber Sec Student & Student Developer*  
 [Portfolio](https://iambgx.in)
