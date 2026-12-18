@@ -4,16 +4,16 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for the ShadowLog distribution website and software.',
+  description: 'Privacy policy for the discontinued ShadowLog project and its website.',
   robots: 'noindex, nofollow',
 };
 
 export default function PrivacyPage() {
   return (
     <>
-      <Nav alwaysOpaque />
+      <Nav />
 
-      <main className="legalPage">
+      <main id="main" className="legalPage">
         <div className="legalContainer">
           <Link href="/" className="backLink">← Back to Home</Link>
           <h1>Privacy Policy</h1>
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
             and is not accessed, controlled, or retained by the Developer.
           </p>
 
-          <h2>3. Information Collected by the Software</h2>
+          <h2 id="software">3. Information Collected by the Software</h2>
           <p>
             ShadowLog is a systems monitoring tool designed exclusively for authorized security research. The Developer
             wishes to make the following <strong>critical distinctions</strong> absolutely clear:
