@@ -5,16 +5,14 @@
 ![API](https://img.shields.io/badge/API-26+-brightgreen?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-2.0-blueviolet?style=for-the-badge)
 
-The Android companion to Shadow Log — a native mobile monitoring framework with **FLAG_SECURE screenshot bypass**, comprehensive notification capture, and full remote command & control. All logs are AES-256-GCM encrypted and compatible with the desktop Decryptor.
+> [!WARNING]
+> **ShadowLog is discontinued.** The repository remains public and unarchived. Development, support and security updates have ended. Existing copies may still record sensitive information.
+>
+> **You are responsible for your actions.** Never monitor anyone without lawful authority and informed consent. Anyone handling recordings is responsible for protecting them and complying with applicable law. Public access to code gives no permission to access a device or someone else’s data.
+>
+> **No warranty.** The developer provides the code, releases, documentation and removal guidance as is. To the fullest extent permitted by law, the developer disclaims liability for harm arising from use, misuse, modification, redistribution or removal, including data loss, privacy breaches and device damage. Rights and duties that the law makes mandatory still apply.
 
----
-
-> [!CAUTION]
-> ### Legal and Ethical Warning
-> **FOR AUTHORIZED EDUCATIONAL AND RESEARCH USE ONLY.**
-> Unauthorized deployment on devices you do not own or have explicit documented permission to monitor is illegal.
-
----
+[Removal guide](https://shadowlog.iambgx.in/#guide) · [Liability notice](https://shadowlog.iambgx.in/terms#liability) · [Privacy](https://shadowlog.iambgx.in/privacy#software) · [GPLv3, sections 15–17](../LICENSE)
 
 ## ⚡ Key Features
 

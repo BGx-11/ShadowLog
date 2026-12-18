@@ -535,6 +535,19 @@ summary::-webkit-details-marker {
 .faq details p {
   padding: 0 1.8em 1.8em 0;
 }
+.footer-notice {
+  padding-block: 2em;
+  border-bottom: 1px solid #ffffff38;
+  color: #d2d2ca;
+  font-size: clamp(15px, 1.1vw, 18px);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.footer-notice a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .footer-inner {
   padding-block: clamp(30px, 3.5vw, 68px);
   gap: 2.6em;

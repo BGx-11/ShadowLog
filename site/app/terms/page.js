@@ -17,23 +17,19 @@ export default function TermsPage() {
         <div className="legalContainer">
           <Link href="/" className="backLink">← Back to Home</Link>
           <h1>Terms of Service</h1>
-          <p className="legalDate">Last updated: April 23, 2026</p>
+          <p className="legalDate">Updated 18 December 2026</p>
 
-          <h2>1. Acceptance of Terms</h2>
+          <h2>1. Scope</h2>
           <p>
-            By accessing this website, downloading, installing, copying, or using ShadowLog (&ldquo;the Software&rdquo;) in
-            any manner, you unconditionally agree to be bound by these Terms of Service (&ldquo;Terms&rdquo;). If you do not
-            agree to every provision of these Terms, you are strictly prohibited from downloading, installing, possessing,
-            or using the Software in any capacity. These Terms constitute a legally binding agreement between you
-            (&ldquo;User&rdquo;, &ldquo;You&rdquo;) and Devansh Agarwal (&ldquo;Developer&rdquo;, &ldquo;Author&rdquo;, &ldquo;We&rdquo;).
+            This notice covers the ShadowLog website, its documentation and removal guidance, and the
+            discontinued Windows and Android software. Devansh Agarwal is the developer. The software’s
+            licence governs the rights it grants. Nothing here overrides that licence or mandatory law.
           </p>
-
-          <h2>2. Nature of the Software</h2>
+          <h2>2. Project status</h2>
           <p>
-            ShadowLog is a <strong>proof-of-concept security research tool</strong> developed for the sole purpose of
-            demonstrating system-level monitoring techniques in controlled, authorized environments. It is an
-            <strong> educational and research instrument</strong>, not a commercial product. The Software is provided as
-            open-source code to advance understanding of cybersecurity attack vectors and defensive strategies.
+            Development, support and security updates have ended. Existing copies can still record
+            private information. The developer cannot inspect your device, remove copies remotely or
+            recall data that others have received. See the <Link href="/privacy#software">privacy notice</Link>.
           </p>
 
           <h2>3. Authorized Use Only</h2>
@@ -71,51 +67,40 @@ export default function TermsPage() {
             authorities in the investigation of any suspected illegal use of the Software.
           </p>
 
-          <h2>5. Complete Disclaimer of Warranty</h2>
+          <h2>5. No warranty or support</h2>
           <p>
-            THE SOFTWARE IS PROVIDED <strong>&ldquo;AS IS&rdquo;</strong> AND <strong>&ldquo;AS AVAILABLE&rdquo;</strong> WITHOUT
-            WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF
-            MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND ACCURACY. THE
-            DEVELOPER MAKES NO WARRANTY THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS, THAT ITS OPERATION WILL
-            BE UNINTERRUPTED, ERROR-FREE, OR SECURE, OR THAT DEFECTS WILL BE CORRECTED.
-          </p>
-          <p>
-            THE DEVELOPER DOES NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY FOR ANY THIRD-PARTY
-            APPLICATIONS, SERVICES, OR PLATFORMS THAT INTERACT WITH THE SOFTWARE.
+            To the fullest extent permitted by law, the developer provides the website, code,
+            releases, uninstaller and guidance as is, without express or implied warranties. This
+            includes warranties of merchantability, fitness for a particular purpose and non-infringement.
+            The developer makes no guarantee of accuracy, availability, security, compatibility,
+            complete removal or data recovery.
           </p>
 
-          <h2>6. Absolute Limitation of Liability</h2>
+          <h2 id="liability">6. Limits on the developer’s liability</h2>
           <p>
-            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER, HIS AFFILIATES,
-            AGENTS, LICENSORS, OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
-            EXEMPLARY, OR PUNITIVE DAMAGES OF ANY KIND, INCLUDING WITHOUT LIMITATION:
+            To the fullest extent permitted by applicable law, the developer and contributors disclaim
+            liability for direct, indirect, incidental, special and consequential losses arising from
+            downloading, installing, using, modifying, sharing or removing ShadowLog, inability to use
+            it, or reliance on the website or guide.
           </p>
-          <ul>
-            <li>Loss of data, profits, revenue, business, goodwill, or anticipated savings</li>
-            <li>Personal injury, emotional distress, or property damage</li>
-            <li>Legal consequences, criminal charges, fines, penalties, or incarceration arising from use or misuse of the Software</li>
-            <li>Damages arising from unauthorized access to or alteration of your transmissions or data</li>
-            <li>Cost of procurement of substitute goods or services</li>
-            <li>Any matter beyond the Developer&apos;s reasonable control</li>
-          </ul>
           <p>
-            THIS LIMITATION APPLIES REGARDLESS OF THE LEGAL THEORY (CONTRACT, TORT, STRICT LIABILITY, NEGLIGENCE,
-            OR OTHERWISE) AND EVEN IF THE DEVELOPER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN
-            JURISDICTIONS THAT DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES,
-            THE DEVELOPER&apos;S LIABILITY SHALL BE LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+            This includes misuse by others, unauthorised monitoring, disclosure or loss of data,
+            damage to devices, interruption of service, financial losses and claims arising from a
+            user’s conduct. The developer does not control third-party services or modified copies.
+          </p>
+          <p>
+            <strong>Legal limits still apply.</strong> Nothing here excludes any liability, obligation,
+            right or remedy that the law does not allow anyone to exclude.
           </p>
 
-          <h2>7. Assumption of Risk</h2>
+          <h2>7. Responsibility for use</h2>
           <p>
-            <strong>You expressly acknowledge and assume all risks</strong> associated with downloading, installing,
-            possessing, and using the Software. You understand that:
+            You are responsible for your own decisions and their consequences. This includes obtaining
+            the required permissions and informed consent, respecting privacy and protecting any data
+            you collect, store, transmit, share or delete. Access to the project does not authorise
+            monitoring. If someone else monitored you, this notice places no responsibility on you
+            for that person’s actions.
           </p>
-          <ul>
-            <li>The Software is a powerful systems and mobile monitoring tool that can capture sensitive data, including keystrokes, notifications, and location data on Android</li>
-            <li>Misuse of the Software may result in severe civil and criminal liability under both computer crime and wiretapping laws</li>
-            <li>You are solely and exclusively responsible for ensuring that your use complies with all applicable laws</li>
-            <li>The Developer has no control over and assumes no responsibility for how the Software is deployed or used after download</li>
-          </ul>
 
           <h2>8. Indemnification</h2>
           <p>
@@ -152,19 +137,16 @@ export default function TermsPage() {
             before downloading, installing, or using the Software. Ignorance of the law is not a defense.
           </p>
 
-          <h2>10. Intellectual Property</h2>
+          <h2>10. Software licence</h2>
           <p>
-            ShadowLog is the intellectual property of the Developer. You are granted a limited, non-exclusive,
-            non-transferable, revocable license to use the Software strictly in accordance with these Terms. You may not
-            sublicense, sell, redistribute, or commercially exploit the Software without explicit written permission from
-            the Developer.
+            ShadowLog is distributed under the GNU General Public License version 3. See the LICENSE
+            file in the repository, particularly sections 15–17 on warranty and liability.
           </p>
 
-          <h2>11. Termination</h2>
+          <h2>11. Third parties</h2>
           <p>
-            The Developer may terminate or suspend your right to use the Software at any time, for any reason, without
-            notice. Upon termination, you must immediately cease all use of the Software and destroy all copies in
-            your possession. Sections 5, 6, 7, 8, and 9 shall survive termination.
+            External services and independently modified copies have their own operators. The
+            developer makes no warranty about their practices, continued availability or security.
           </p>
 
           <h2>12. Severability</h2>
