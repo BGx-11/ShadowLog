@@ -1,71 +1,74 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import { useEffect, useRef, useState } from 'react';
+import { Arrow, Eye } from './Marks';
 
-export default function Nav({ alwaysOpaque = false }) {
-  const [scrolled, setScrolled] = useState(alwaysOpaque);
-  const [menuOpen, setMenuOpen] = useState(false);
+const links = [
+  ['Project notes', '/#notes'],
+  ['Removal guide', '/#guide'],
+  ['FAQ', '/#faq'],
+];
 
+export default function Nav() {
+  const [open, setOpen] = useState(false);
+  const nav = useRef(null);
+  const toggle = useRef(null);
   useEffect(() => {
-    if (alwaysOpaque) return;
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, [alwaysOpaque]);
-
-  useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
-  }, [menuOpen]);
-
-  const closeMenu = useCallback(() => setMenuOpen(false), []);
-
+    if (!open) return;
+    function dismiss(e) {
+      if (!nav.current?.contains(e.target)) setOpen(false);
+    }
+    function escape(e) {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    }
+    const desktop = matchMedia('(min-width: 761px)');
+    function close() {
+      setOpen(false);
+    }
+    desktop.addEventListener('change', close);
+    document.addEventListener('pointerdown', dismiss);
+    document.addEventListener('focusin', dismiss);
+    document.addEventListener('keydown', escape);
+    return () => {
+      desktop.removeEventListener('change', close);
+      document.removeEventListener('pointerdown', dismiss);
+      document.removeEventListener('focusin', dismiss);
+      document.removeEventListener('keydown', escape);
+    };
+  }, [open]);
   return (
-    <nav className={`nav ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'menuActive' : ''}`} role="navigation">
-      <div className="navInner">
-        <Link href="/" className="navLogo" onClick={closeMenu}>
-          <div className="navLogoIcon">
-            <Image src="/logo.png" alt="ShadowLog" width={20} height={20} priority />
-          </div>
-          <span>ShadowLog</span>
-          <span style={{
-            fontSize: '0.68rem',
-            fontWeight: 700,
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            padding: '2px 8px',
-            borderRadius: 'var(--radius-full)',
-            background: 'rgba(239, 68, 68, 0.1)',
-            color: '#dc2626',
-            border: '1px solid rgba(239, 68, 68, 0.25)',
-            marginLeft: '4px'
-          }}>Discontinued</span>
+    <header className="wrap site-head">
+      {open && <div className="menu-shade" aria-hidden="true" />}
+      <nav ref={nav} aria-label="Site navigation">
+        <Link className="brand" href="/" onClick={() => setOpen(false)}>
+          <Eye />
+          ShadowLog
         </Link>
-
-        <ul className={`navLinks ${menuOpen ? 'menuActive' : ''}`}>
-          <li><a href="/#features" onClick={closeMenu}>Features</a></li>
-          <li><a href="/#download" onClick={closeMenu}>Download</a></li>
-          <li><a href="/#changelog" onClick={closeMenu}>Changelog</a></li>
-          <li><a href="/#setup" onClick={closeMenu}>Documentation</a></li>
-          <li><a href="/#tools" onClick={closeMenu}>FAQ</a></li>
-        </ul>
-
-        <div className="navActions">
-          <a href="https://github.com/BGx-11/ShadowLog" target="_blank" rel="noopener noreferrer" className="btn btn-ghost btn-sm">
-            GitHub
-          </a>
-          <button className={`navToggle ${menuOpen ? 'navToggleActive' : ''}`} onClick={() => setMenuOpen(!menuOpen)}>
-            <span className="hamburger">
-              <span className="hamburgerLine"></span>
-              <span className="hamburgerLine"></span>
-              <span className="hamburgerLine"></span>
-            </span>
-          </button>
+        <button
+          className="toggle"
+          ref={toggle}
+          aria-expanded={open}
+          aria-controls="nav-links"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? 'Close' : 'Menu'} <span aria-hidden="true" />
+        </button>
+        <div className="links" id="nav-links" data-open={open}>
+          {links.map(([label, href]) => (
+            <Link href={href} key={label} onClick={() => setOpen(false)}>
+              {label}
+              <Arrow direction="down" />
+            </Link>
+          ))}
+          <Link className="privacy-link" href="/privacy" onClick={() => setOpen(false)}>
+            Privacy <Arrow />
+          </Link>
         </div>
-      </div>
-    </nav>
+      </nav>
+    </header>
   );
 }

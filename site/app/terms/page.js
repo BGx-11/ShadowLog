@@ -4,16 +4,16 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for ShadowLog, a discrete activity analytics framework for authorized cybersecurity research.',
+  description: 'Terms for the discontinued ShadowLog project.',
   robots: 'noindex, nofollow',
 };
 
 export default function TermsPage() {
   return (
     <>
-      <Nav alwaysOpaque />
+      <Nav />
 
-      <main className="legalPage">
+      <main id="main" className="legalPage">
         <div className="legalContainer">
           <Link href="/" className="backLink">← Back to Home</Link>
           <h1>Terms of Service</h1>
