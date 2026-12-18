@@ -3,18 +3,17 @@
 ![Go](https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20|%20Android-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Build](https://img.shields.io/badge/Build-Hardened-success?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-4.0-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Discontinued-critical?style=for-the-badge)
 
 > [!WARNING]
-> ### 🛑 Project Discontinued
-> **ShadowLog is discontinued and no longer actively maintained.**  
-> This repository and its releases are archived for educational and security research reference only. No further updates, feature additions, bug fixes, or security patches will be provided.
+> **ShadowLog is discontinued.** The repository remains public and unarchived. Development, support and security updates have ended. Existing copies may still record sensitive information.
+>
+> **You are responsible for your actions.** Never monitor anyone without lawful authority and informed consent. Anyone handling recordings is responsible for protecting them and complying with applicable law. Public access to code gives no permission to access a device or someone else’s data.
+>
+> **No warranty.** The developer provides the code, releases, documentation and removal guidance as is. To the fullest extent permitted by law, the developer disclaims liability for harm arising from use, misuse, modification, redistribution or removal, including data loss, privacy breaches and device damage. Rights and duties that the law makes mandatory still apply.
 
-**Official Website**: [shadowlog.iambgx.in](https://shadowlog.iambgx.in)
-
-Shadow Log is a high-performance, native systems monitoring framework engineered for advanced cybersecurity research and authorized security demonstrations. Built in Go (Windows) and Kotlin (Android) with zero runtime dependencies, it provides an enterprise-grade approach to discrete activity capture, low-resource processing, and multi-channel exfiltration — hardened against reverse engineering, sandbox analysis, and endpoint detection systems.
+[Removal guide](https://shadowlog.iambgx.in/#guide) · [Liability notice](https://shadowlog.iambgx.in/terms#liability) · [Privacy](https://shadowlog.iambgx.in/privacy#software) · [GPLv3, sections 15–17](LICENSE)
 
 ### 🏗️ Architecture Overview
 
@@ -43,13 +42,6 @@ graph TD
         M -->|Localhost:58292| N[Web Dashboard]
     end
 ```
-
----
-
-> [!CAUTION]
-> ### Legal and Ethical Warning
-> **FOR AUTHORIZED EDUCATIONAL AND RESEARCH USE ONLY.**
-> Unauthorized deployment of monitoring tools on systems or mobile devices you do not own or have explicit, documented permission to monitor is illegal and a violation of privacy laws (such as the Computer Fraud and Abuse Act). This includes both Windows PCs and Android devices. Covertly installing mobile tracking applications or intercepting notifications and communications on devices you do not legally own constitutes a severe criminal offense. This software is provided "as-is" for security professionals and students to study system hooks and secure exfiltration techniques. The developer assumes no liability for misuse, data loss, or legal consequences resulting from the use of this tool. By using this software, you agree to our official [Terms of Service](https://shadowlog.iambgx.in/terms) and [Privacy Policy](https://shadowlog.iambgx.in/privacy).
 
 ---
 

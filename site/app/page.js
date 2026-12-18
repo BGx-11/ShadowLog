@@ -15,6 +15,10 @@ const questions = [
     'I’ve kept the code public as a record of the project. Development has ended, and the GitHub repository is still unarchived.',
   ],
   [
+    'Who is responsible for how ShadowLog is used?',
+    'Anyone using or sharing a copy is responsible for their own actions, including obtaining permission and protecting personal data. The developer does not authorise surveillance. If someone monitored you without consent, you are not responsible for their actions.',
+  ],
+  [
     'Did existing copies stop running?',
     'Ending development doesn’t switch off installed copies. This site can’t inspect your device or tell whether the software is running.',
   ],
@@ -86,6 +90,10 @@ export default function Home() {
             <p>
               If someone is monitoring you, removing software could alert them. Use a different
               device to get help and consider preserving evidence first.
+            </p>
+            <p>
+              This guide offers general information. The developer can’t guarantee complete removal
+              or recovery of recorded data.
             </p>
             <a className="under" href="https://consumer.ftc.gov/articles/stalkerware-what-know">
               Safety advice from the FTC <Arrow />
