@@ -1,9 +1,24 @@
 import Link from 'next/link';
+import { description, pageMetadata, site, title } from './site';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Computer from '@/components/Computer';
 import Guide from '@/components/Guide';
 import { Arrow, Device, Eye } from '@/components/Marks';
+
+export const metadata = pageMetadata('/', title, description);
+
+const notice = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': site + '/#website', name: 'ShadowLog', url: site + '/' },
+    {
+      '@type': 'WebPage', url: site + '/', name: title, description,
+      isPartOf: { '@id': site + '/#website' },
+      mainContentOfPage: { '@type': 'WebPageElement', name: 'Removal guide', url: site + '/#guide' },
+    },
+  ],
+};
 
 const questions = [
   [
@@ -31,6 +46,7 @@ const questions = [
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(notice).replace(/</g, '\\u003c') }} />
       <Nav />
       <main id="main">
         <section className="hero wrap" aria-labelledby="title">

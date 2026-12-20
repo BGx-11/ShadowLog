@@ -1,10 +1,11 @@
+import { pageMetadata } from '../site';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Terms of Service',
-  description: 'Terms for the discontinued ShadowLog project.',
+  ...pageMetadata('/terms', 'Terms of Service · ShadowLog',
+    'Terms for the discontinued ShadowLog project.'),
   robots: 'noindex, nofollow',
 };
 

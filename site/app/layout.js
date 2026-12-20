@@ -1,4 +1,5 @@
 import localFont from 'next/font/local';
+import { site } from './site';
 import './globals.css';
 
 const archivo = localFont({
@@ -14,16 +15,9 @@ const instrument = localFont({
   display: 'swap',
 });
 
-const title = 'ShadowLog is discontinued';
-const description =
-  'Development has ended. Learn about the former Windows and Android project, what it recorded and where to find device removal help.';
-
 export const metadata = {
-  metadataBase: new URL('https://shadowlog.iambgx.in'),
-  title: { default: title, template: '%s · ShadowLog' },
-  description,
-  authors: [{ name: 'Devansh Agarwal', url: 'https://iambgx.in' }],
-  openGraph: { type: 'website', title, description, siteName: 'ShadowLog' },
+  metadataBase: new URL(site),
+  authors: [{ name: 'Devansh Agarwal', url: 'https://iambgx.in/' }],
   icons: { icon: { url: '/eye.svg', type: 'image/svg+xml' } },
 };
 

@@ -1,10 +1,11 @@
+import { pageMetadata } from '../site';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Privacy Policy',
-  description: 'Privacy policy for the discontinued ShadowLog project and its website.',
+  ...pageMetadata('/privacy', 'Privacy Policy · ShadowLog',
+    'Privacy policy for the discontinued ShadowLog project and its website.'),
   robots: 'noindex, nofollow',
 };
 
