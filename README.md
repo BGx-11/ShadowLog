@@ -1,16 +1,25 @@
-# ShadowLog
+<p>
+  <a href="https://shadowlog.iambgx.in/#guide">
+    <img src="./docs/cover.svg" width="100%" alt="ShadowLog is discontinued · Windows and Android removal guide">
+  </a>
+</p>
 
-**Discontinued.** Development, support and security updates have ended. This repository remains public so people can identify the software and find removal information.
+**[Removal guide](https://shadowlog.iambgx.in/#guide)** · [Privacy](https://shadowlog.iambgx.in/privacy#software) · [FAQ](https://shadowlog.iambgx.in/#faq)
 
-ShadowLog recorded input on Windows and Android. Existing installations may still capture passwords, messages and other sensitive information. Recordings may already have been sent to another device.
+I’ve stopped developing and supporting ShadowLog. There will be no further security updates. I’m keeping this repository public so people can identify the software and find removal instructions.
 
-## If you found ShadowLog on a device
+**Existing copies can still run.** ShadowLog could record what people typed on Windows and Android, including passwords and private messages.
 
-[Removal guide](https://shadowlog.iambgx.in/#guide) · [Android notes](mobile/README.md) · [What the software collected](https://shadowlog.iambgx.in/privacy#software)
+## If you find ShadowLog
 
-If someone may be monitoring you, use a separate trusted device to seek help. Changing settings or removing the software could alert that person.
+If someone may be monitoring you, changing settings or removing the app could alert them. Use a separate, trusted device to [plan what to do next](https://www.techsafety.org/spyware-and-stalkerware-phone-surveillance).
 
-The Windows uninstaller is available in [GitHub Releases](https://github.com/BGx-11/ShadowLog/releases). Removing an installation cannot retrieve copies of data that have already left the device.
+When it’s safe to make changes, choose the instructions for your device.
+
+- **Windows** · Check [installed apps](https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows) for ShadowLog. If you recognise the entry, choose **Uninstall**. The Windows package in the [v4.0 release](https://github.com/BGx-11/ShadowLog/releases/tag/v4.0) also includes `Uninstaller.exe`.
+- **Android** · Read the [Android removal notes](mobile/README.md) or follow [Google’s uninstall instructions](https://support.google.com/googleplay/answer/13627402?hl=en).
+
+A missing app entry doesn’t rule out monitoring. If you can’t find or remove the app, ask a trusted technician for help. Removing it cannot recall recordings already sent to another device.
 
 ## Responsibility and license
 
